@@ -1,0 +1,262 @@
+{
+ "featured": "org.schabi.newpipe",
+ "apps": [
+  {
+   "id": "com.beemdevelopment.aegis",
+   "name": "Aegis Authenticator",
+   "category": "Privacy",
+   "summary": "Two-factor codes, encrypted on your device",
+   "github": "beemdevelopment/Aegis"
+  },
+  {
+   "id": "com.x8bit.bitwarden",
+   "name": "Bitwarden",
+   "category": "Privacy",
+   "summary": "Password manager",
+   "github": "bitwarden/android"
+  },
+  {
+   "id": "com.kunzisoft.keepass.libre",
+   "name": "KeePassDX",
+   "category": "Privacy",
+   "summary": "Offline password vault",
+   "github": "Kunzisoft/KeePassDX"
+  },
+  {
+   "id": "im.molly.app",
+   "name": "Molly",
+   "category": "Privacy",
+   "summary": "Hardened Signal fork",
+   "github": "mollyim/mollyim-android"
+  },
+  {
+   "id": "ch.protonvpn.android",
+   "name": "Proton VPN",
+   "category": "Privacy",
+   "summary": "VPN by Proton",
+   "github": "ProtonVPN/android-app"
+  },
+  {
+   "id": "com.celzero.bravedns",
+   "name": "Rethink DNS",
+   "category": "Privacy",
+   "summary": "Firewall, DNS and blocker",
+   "github": "celzero/rethink-app"
+  },
+  {
+   "id": "org.schabi.newpipe",
+   "name": "NewPipe",
+   "category": "Media",
+   "summary": "Lightweight video and audio streaming",
+   "github": "TeamNewPipe/NewPipe"
+  },
+  {
+   "id": "org.videolan.vlc",
+   "name": "VLC",
+   "category": "Media",
+   "summary": "Plays almost any audio or video file"
+  },
+  {
+   "id": "de.danoeh.antennapod",
+   "name": "AntennaPod",
+   "category": "Media",
+   "summary": "Podcast manager",
+   "github": "AntennaPod/AntennaPod"
+  },
+  {
+   "id": "com.junkfood.seal",
+   "name": "Seal",
+   "category": "Media",
+   "summary": "Video and audio downloader",
+   "github": "JunkFood02/Seal"
+  },
+  {
+   "id": "org.oxycblt.auxio",
+   "name": "Auxio",
+   "category": "Media",
+   "summary": "Simple local music player",
+   "github": "OxygenCobalt/Auxio"
+  },
+  {
+   "id": "org.fossify.gallery",
+   "name": "Fossify Gallery",
+   "category": "Media",
+   "summary": "Photo and video gallery without ads",
+   "github": "FossifyOrg/Gallery"
+  },
+  {
+   "id": "com.termux",
+   "name": "Termux",
+   "category": "Tools",
+   "summary": "Terminal and Linux environment",
+   "github": "termux/termux-app"
+  },
+  {
+   "id": "org.localsend.localsend_app",
+   "name": "LocalSend",
+   "category": "Tools",
+   "summary": "Share files to nearby devices",
+   "github": "localsend/localsend"
+  },
+  {
+   "id": "me.zhanghai.android.files",
+   "name": "Material Files",
+   "category": "Tools",
+   "summary": "Material Design file manager",
+   "github": "zhanghai/MaterialFiles"
+  },
+  {
+   "id": "dev.imranr.obtainium",
+   "name": "Obtainium",
+   "category": "Tools",
+   "summary": "Get app updates straight from their sources",
+   "github": "ImranR98/Obtainium"
+  },
+  {
+   "id": "com.looker.droidify",
+   "name": "Droid-ify",
+   "category": "Tools",
+   "summary": "Material You F-Droid client",
+   "github": "Droid-ify/client"
+  },
+  {
+   "id": "app.organicmaps",
+   "name": "Organic Maps",
+   "category": "Tools",
+   "summary": "Offline maps without tracking",
+   "github": "organicmaps/organicmaps"
+  },
+  {
+   "id": "app.lawnchair",
+   "name": "Lawnchair",
+   "category": "Launchers",
+   "summary": "Pixel-style launcher",
+   "github": "LawnchairLauncher/lawnchair"
+  },
+  {
+   "id": "de.mm20.launcher2.release",
+   "name": "Kvaesitso",
+   "category": "Launchers",
+   "summary": "Search-focused launcher",
+   "github": "MM2-0/Kvaesitso"
+  },
+  {
+   "id": "fr.neamar.kiss",
+   "name": "KISS Launcher",
+   "category": "Launchers",
+   "summary": "Tiny, fast, search-first launcher",
+   "github": "Neamar/KISS"
+  },
+  {
+   "id": "app.olauncher",
+   "name": "Olauncher",
+   "category": "Launchers",
+   "summary": "Minimal text launcher",
+   "github": "tanujnotes/Olauncher"
+  },
+  {
+   "id": "helium314.keyboard",
+   "name": "HeliBoard",
+   "category": "Customization",
+   "summary": "Private, offline keyboard",
+   "github": "Helium314/HeliBoard"
+  },
+  {
+   "id": "dev.patrickgold.florisboard",
+   "name": "FlorisBoard",
+   "category": "Customization",
+   "summary": "Open-source keyboard",
+   "github": "florisboard/florisboard"
+  },
+  {
+   "id": "com.drdisagree.iconify",
+   "name": "Iconify",
+   "category": "Customization",
+   "summary": "Theme your system UI (needs root)",
+   "github": "Mahmud0808/Iconify"
+  },
+  {
+   "id": "net.nurik.roman.muzei",
+   "name": "Muzei",
+   "category": "Customization",
+   "summary": "Live wallpaper with famous artworks",
+   "github": "muzei/muzei"
+  },
+  {
+   "id": "io.github.sds100.keymapper",
+   "name": "Key Mapper",
+   "category": "Customization",
+   "summary": "Remap hardware buttons",
+   "github": "keymapperorg/KeyMapper"
+  },
+  {
+   "id": "org.breezyweather",
+   "name": "Breezy Weather",
+   "category": "Customization",
+   "summary": "Material You weather with widgets",
+   "github": "breezy-weather/breezy-weather"
+  },
+  {
+   "id": "org.mozilla.fennec_fdroid",
+   "name": "Fennec",
+   "category": "Browsers",
+   "summary": "Firefox build from F-Droid"
+  },
+  {
+   "id": "org.cromite.cromite",
+   "name": "Cromite",
+   "category": "Browsers",
+   "summary": "Chromium with ad blocking and privacy fixes",
+   "github": "uazo/cromite"
+  },
+  {
+   "id": "net.thunderbird.android",
+   "name": "Thunderbird",
+   "category": "Communication",
+   "summary": "Email client",
+   "github": "thunderbird/thunderbird-android"
+  },
+  {
+   "id": "im.vector.app",
+   "name": "Element",
+   "category": "Communication",
+   "summary": "Matrix chat",
+   "github": "element-hq/element-android"
+  },
+  {
+   "id": "org.fossify.messages",
+   "name": "Fossify Messages",
+   "category": "Communication",
+   "summary": "SMS and MMS app",
+   "github": "FossifyOrg/Messages"
+  },
+  {
+   "id": "org.fossify.filemanager",
+   "name": "Fossify File Manager",
+   "category": "Tools",
+   "summary": "Simple file manager",
+   "github": "FossifyOrg/File-Manager"
+  },
+  {
+   "id": "org.fossify.calendar",
+   "name": "Fossify Calendar",
+   "category": "Tools",
+   "summary": "Offline calendar",
+   "github": "FossifyOrg/Calendar"
+  },
+  {
+   "id": "org.fossify.phone",
+   "name": "Fossify Phone",
+   "category": "Communication",
+   "summary": "Dialer without ads",
+   "github": "FossifyOrg/Phone"
+  },
+  {
+   "id": "app.grapheneos.apps",
+   "name": "GrapheneOS App Store",
+   "category": "Tools",
+   "summary": "GrapheneOS app repository client (for GrapheneOS)",
+   "github": "GrapheneOS/Apps"
+  }
+ ]
+}
